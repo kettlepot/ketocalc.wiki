@@ -4,6 +4,8 @@ My son is on the ketogenic diet to help control his seizures. We are under the s
 
 As an example using carbs, one exchange of cucumbers without the peel is 36.4 grams. One exchange with the peal is 23.3 grams. Fresh strawberries are 12 grams. 
 
+To see the food items currently supported, visit <https://github.com/kettlepot/ketocalc/wiki/Currently-Supported-Food-Items>.
+
 As a note of caution, these exchanges may be different between hospitals or different implementations of the ketogenic diet.
 
 The ketogenic diet is a medication. As such, please consult your doctor for advice!
